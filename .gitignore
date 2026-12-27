@@ -1,0 +1,18 @@
+# Virtual environment (do not push)
+.venv/
+.venv-1/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Archive & temporary files
+*.zip
+assets/input/_temp_*.wav
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
